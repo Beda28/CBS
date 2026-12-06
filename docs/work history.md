@@ -4,4 +4,5 @@
 # 2. 작업 내역
 ```md
 - docs: README, docs 작성
+- feat: ems 기본 db 세팅
 ```
