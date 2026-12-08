@@ -9,4 +9,14 @@ export class EmsController {
   getTest(): string {
     return this.emsService.getTest();
   }
+
+  @Get('ems')
+  getList() {
+    return this.emsService.getList();
+  }
+
+  @Get('add')
+  addEmp() {
+    return this.emsService.addEmp()
+  }
 }
