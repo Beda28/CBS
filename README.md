@@ -16,3 +16,7 @@
 # 2. 작업 진행 기록
 
 [ 이곳을 참고해주세요. ](/docs/work%20history.md)
+
+# 3. 프로젝트 노션
+
+[ 이곳을 참고해주세요. ](https://app.notion.com/p/CBS-42e24e53d01d80679f6ac9552f26826e)

@@ -5,4 +5,6 @@
 ```md
 - docs: README, docs 작성
 - feat: ems 기본 db 세팅
+- feat: backend 기본 세팅
+- docs: history 작성, notion 문서 연결
 ```
