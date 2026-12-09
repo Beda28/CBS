@@ -7,4 +7,6 @@
 - feat: ems 기본 db 세팅
 - feat: backend 기본 세팅
 - docs: history 작성, notion 문서 연결
+- refactor: EMS API 기능별 기본 구조로 분리
+- feat: 부서 crud 추가
 ```
