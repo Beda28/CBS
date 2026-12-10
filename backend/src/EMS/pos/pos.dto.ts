@@ -1,5 +1,5 @@
 import { validateEach } from '@nestjs/common/utils/validate-each.util.js';
-import { IsInt, IsString, Length, Matches, Max, Min, ValidateIf } from 'class-validator';
+import { IsInt, IsString, Length, Matches, ValidateIf } from 'class-validator';
 
 export class CreatePosDto {
   @IsString()
@@ -8,13 +8,9 @@ export class CreatePosDto {
   name!: string;
 
   @IsInt()
-  @Min(-2147483647)
-  @Max(2147483647)
   dep_id!: number;
 
   @IsInt()
-  @Min(-2147483647)
-  @Max(2147483647)
   level!: number;
 }
 
@@ -27,13 +23,9 @@ export class UpdatePosDto {
 
   @ValidateIf((_object, value) => value !== undefined)
   @IsInt()
-  @Min(-2147483647)
-  @Max(2147483647)
   dep_id?: number;
 
   @ValidateIf((_object, value) => value !== undefined)
   @IsInt()
-  @Min(-2147483647)
-  @Max(2147483647)
   level?: number;
 }
