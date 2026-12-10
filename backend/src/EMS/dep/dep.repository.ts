@@ -18,14 +18,17 @@ export class DepRepository {
   }
   
   async add(name: string) {
-    return await this.departments.insert({ name: name })
+    const result = await this.departments.insert({ name: name })
+    return result.identifiers[0]
   }
 
   async update(id: number, name: string) {
-    return await this.departments.update({ id }, { name })
+    const result = await this.departments.update({ id }, { name })
+    return { affected: result.affected }
   }
 
   async delete(id: number) {
-    return await this.departments.delete({ id })
+    const result = await this.departments.delete({ id })
+    return { affected: result.affected }
   }
 }
