@@ -37,6 +37,18 @@ services:
       db:
         condition: service_healthy
 
+  frontend:
+    container_name: CBS-FRONT
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/index.html:/app/index.html
+      - ./frontend/vite.config.ts:/app/vite.config.ts
+    depends_on:
+      - backend
+
 volumes:
   db:
     name: CBS-DB
